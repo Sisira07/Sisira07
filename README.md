@@ -44,7 +44,7 @@
 
 ---
 
-## ✨ GitHub Magic
+## ✨ GitHub Stats
 
 <div align="center">
 
@@ -54,25 +54,12 @@
 
 </div>
 
----
-
-## 📈 Streak Stats
-
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=Sisira07&theme=midnight-purple&hide_border=true"/>
 
 </div
   
----
-
-## ☕ Current Side Quests
-
-- 📚 Preparing for Software Engineering Internships
-- 🚀 Building Portfolio Projects
-- 🔍 Exploring CNCF & Open Source Ecosystem
-- 🛡️ Learning Security Fundamentals
-
 ---
 
 ## 📫 Connect With Me
