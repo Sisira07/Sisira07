@@ -8,7 +8,7 @@
 
 </div>
 
-## 📫 Connect With Me
+## Connect With Me
 
 <div align="center">
 
@@ -24,7 +24,7 @@
 
 ---
 
-## 🦋 Current Quest Log
+## Current Quest Log
 
 - ⚔️ Grinding Data Structures & Algorithms
 - 🌐 Building Full Stack Applications
@@ -34,7 +34,7 @@
 
 ---
 
-## 🌙 Tech Universe
+## Tech Universe
 
 <div align="center">
 
@@ -58,7 +58,7 @@
 
 ---
 
-## ✨ GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
