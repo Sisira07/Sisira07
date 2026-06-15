@@ -8,6 +8,20 @@
 
 </div>
 
+## 📫 Connect With Me
+
+<div align="center">
+
+<a href="mailto:asapu.sisira@gmail.com">
+  <img src="https://img.shields.io/badge/Email-C084FC?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/asapusisira07/">
+  <img src="https://img.shields.io/badge/LinkedIn-A855F7?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</div>
+
 ---
 
 ## 🦋 Current Quest Log
@@ -24,19 +38,19 @@
 
 <div align="center">
 
-### 💻 Languages
+### Languages
 
 <img src="https://skillicons.dev/icons?i=java,python,js,html,css" />
 
-### 🌐 Web Development
+### Web Development
 
 <img src="https://skillicons.dev/icons?i=react,django,nodejs,mysql" />
 
-### ⚙️ DevOps & Cloud
+### DevOps & Cloud
 
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,git,github" />
 
-### 🛠️ Tools
+### Tools
 
 <img src="https://skillicons.dev/icons?i=vscode,idea,postman" />
 
@@ -60,20 +74,4 @@
 
 </div
   
----
-
-## 📫 Connect With Me
-
-<div align="center">
-
-<a href="mailto:asapu.sisira@gmail.com">
-  <img src="https://img.shields.io/badge/Email-C084FC?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/asapusisira07/">
-  <img src="https://img.shields.io/badge/LinkedIn-A855F7?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</div>
-
 ---
