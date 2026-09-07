@@ -20,6 +20,8 @@
   <img src="https://img.shields.io/badge/LinkedIn-A855F7?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
+<a href="https://sisira07.github.io/sisira_portfolio/"> <img src="https://img.shields.io/badge/Portfolio-9333EA?style=for-the-badge&logo=googlechrome&logoColor=white"/> </a>
+
 </div>
 
 ---
